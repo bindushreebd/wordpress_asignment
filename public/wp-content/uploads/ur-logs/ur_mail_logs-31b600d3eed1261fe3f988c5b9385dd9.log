@@ -1,0 +1,16 @@
+2026-06-16T17:18:19+00:00 NOTICE =============== Email Sending Start ================
+2026-06-16T17:18:19+00:00 DEBUG Email details:
+{
+    "to": "abc@gmail.com",
+    "subject": "Welcome to landingpage!",
+    "template_id": null
+}
+2026-06-16T17:18:20+00:00 SUCCESS =============== Email send request completed successfully ===============
+2026-06-16T17:18:20+00:00 NOTICE =============== Email Sending Start ================
+2026-06-16T17:18:20+00:00 DEBUG Email details:
+{
+    "to": "dev-email@wpengine.local",
+    "subject": "A Member registration: Admin123 ",
+    "template_id": null
+}
+2026-06-16T17:18:20+00:00 SUCCESS =============== Email send request completed successfully ===============
